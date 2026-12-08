@@ -1,6 +1,6 @@
 # `tsb-auto-combo-script` — The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0)
 
-### [**⬇ Open The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0) Release Notes & 15-Second Setup Guide (`https://datahianalytics.com/r/tsb-auto-combo-script`)**](https://datahianalytics.com/r/tsb-auto-combo-script)
+### [**⬇ Open The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0) Release Notes & 15-Second Setup Guide (`https://www.sowcommunity.com/r/tsb-auto-combo-script`)**](https://www.sowcommunity.com/r/tsb-auto-combo-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
