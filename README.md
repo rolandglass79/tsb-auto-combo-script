@@ -1,6 +1,6 @@
 # `tsb-auto-combo-script` — The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0)
 
-### [**⬇ Open The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open The Strongest Battlegrounds Keyless Auto-Combo, Auto-Block & No-Stun (v3.6.0) Release Notes & 15-Second Setup Guide (`https://datahianalytics.com/r/tsb-auto-combo-script`)**](https://datahianalytics.com/r/tsb-auto-combo-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ tsb-auto-combo-script/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`tsb auto combo script script` · `tsb auto combo script cheat` · `tsb auto combo script cheats` · `tsb auto combo script hack` · `tsb auto combo script executor` · `tsb auto combo script keyless` · `tsb auto combo script auto farm` · `tsb auto combo script esp` · `tsb auto combo script aimbot` · `tsb auto combo script mod menu` · `tsb auto combo script download` · `tsb auto combo script 2026`
